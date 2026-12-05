@@ -1,3 +1,4 @@
 # MyList
+# 说明：直连 IP 段。域名类规则优先于 IP 类，因此此处只兜底直连目标。
 IP-CIDR,213.35.119.0/24,no-resolve
 IP-CIDR,35.212.214.0/24,no-resolve

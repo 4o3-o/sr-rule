@@ -1,6 +1,9 @@
 # MyList
+# 说明：直连域名表。此处仅放需要用自有/指定 DNS 解析的域名。
+# 若某个域名只是不想走代理，但希望用加密 DNS 解析，请放到 [Host] 的 DNS 映射里，
+# 不要放进本表——本表命中 DIRECT 后，该域名的解析仍走 dns-server。
 DOMAIN-SUFFIX,mijia.tech
-DOMAIN-SUFFIX,*.x.vcvit.me
+DOMAIN-SUFFIX,x.vcvit.me
 DOMAIN-SUFFIX,2000800.xyz
 DOMAIN-SUFFIX,wise.com
 DOMAIN-SUFFIX,m-team.cc
@@ -20,7 +23,6 @@ DOMAIN-SUFFIX,alipayobjects.com
 DOMAIN-SUFFIX,jupsh.cn
 DOMAIN-SUFFIX,dsmxp.com
 DOMAIN-SUFFIX,debian.org
-DOMAIN-SUFFIX,download.nvidia.com
 DOMAIN-SUFFIX,ubuntu.com
 DOMAIN-SUFFIX,r2.cloudflarestorage.com
 DOMAIN-SUFFIX,coze.cn
